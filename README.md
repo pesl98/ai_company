@@ -1,0 +1,2 @@
+# ai_company
+ideas
